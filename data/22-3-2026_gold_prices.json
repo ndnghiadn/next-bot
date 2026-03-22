@@ -1,0 +1,68 @@
+[
+  {
+    "date": "22/3/2026",
+    "timestamp": "2026-03-22T12:51:01.460Z",
+    "source": "BTMC",
+    "gold_type": "VÀNG MIẾNG BẢO TÍN MINH CHÂU 999.9",
+    "prices": {
+      "buy": 16860,
+      "sell": 17160,
+      "buyStr": "16.860",
+      "sellStr": "17.160",
+      "timestamp": "2026-03-22T12:51:01.450Z"
+    },
+    "metadata": {
+      "currency": "VND",
+      "unit": "chỉ",
+      "purity": "999.9",
+      "provider": "BẢO TÍN MINH CHÂU",
+      "location": "Vietnam",
+      "update_frequency": "*/1 * * * *"
+    },
+    "analysis_ready": true
+  },
+  {
+    "date": "22/3/2026",
+    "timestamp": "2026-03-22T13:35:10.797Z",
+    "source": "BTMC",
+    "gold_type": "VÀNG MIẾNG BẢO TÍN MINH CHÂU 999.9",
+    "prices": {
+      "buy": 16860,
+      "sell": 999,
+      "buyStr": "16.860",
+      "sellStr": "999",
+      "timestamp": "2026-03-22T13:35:10.795Z"
+    },
+    "metadata": {
+      "currency": "VND",
+      "unit": "chỉ",
+      "purity": "999.9",
+      "provider": "BẢO TÍN MINH CHÂU",
+      "location": "Vietnam",
+      "update_frequency": "*/60 * * * *"
+    },
+    "analysis_ready": true
+  },
+  {
+    "date": "22/3/2026",
+    "timestamp": "2026-03-22T14:15:04.949Z",
+    "source": "BTMC",
+    "gold_type": "VANG MIENG BAO TIN MINH CHAU 999.9",
+    "prices": {
+      "buy": 16860,
+      "sell": 17160,
+      "buyStr": "16.860",
+      "sellStr": "17.160",
+      "timestamp": "2026-03-22T14:15:04.947Z"
+    },
+    "metadata": {
+      "currency": "VND",
+      "unit": "chi",
+      "purity": "999.9",
+      "provider": "Bao Tin Minh Chau",
+      "location": "Vietnam",
+      "update_frequency": "*/60 * * * *"
+    },
+    "analysis_ready": true
+  }
+]

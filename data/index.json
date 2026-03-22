@@ -1,0 +1,13 @@
+{
+  "last_updated": "2026-03-22T14:27:13.830Z",
+  "total_days": 1,
+  "files": [
+    {
+      "file": "22-3-2026_gold_prices.json",
+      "date": "22/3/2026",
+      "path": "./data/22-3-2026_gold_prices.json"
+    }
+  ],
+  "source": "BTMC Gold Price Bot",
+  "description": "Daily gold price data"
+}
